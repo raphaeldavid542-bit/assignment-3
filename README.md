@@ -1,4 +1,8 @@
+
 TASK 1
+
+
+
 Normal variable stores a value directly,the variable name refers to a specific memory location that holds the value,to modify the value you assign a new variable using the assignment operator =
 Pointer stores the memory address of another variable,the pointer points to a memory location where a value is stored,to modify the value you change the value at the address using derefencing.
 
